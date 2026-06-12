@@ -1,5 +1,5 @@
 # Ramp Stack Warm Signal Monitor
-### An n8n + OpenAI workflow that detects accounting firm staffing pressure and routes hot leads to AEs automatically — built in public for Ramp Stack's GTM team.
+### An n8n + OpenAI workflow that detects accounting firm staffing pressure and routes hot leads to AEs automatically, built for Ramp Stack's GTM team.
 
 ---
 
